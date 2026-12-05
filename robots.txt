@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joefury13.com/sitemap.xml
